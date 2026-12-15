@@ -5,7 +5,7 @@ updates:
   schedule:
     interval: weekly
     day: thursday
-    time: 07:15
+    time: '07:15'
     timezone: Etc/UTC
   groups:
     codeql:
@@ -26,7 +26,7 @@ updates:
   schedule:
     interval: weekly
     day: wednesday
-    time: 04:45
+    time: '04:45'
     timezone: Etc/UTC
   groups:
     test-tools:
